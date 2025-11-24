@@ -26,6 +26,14 @@ function renderizaCard(dados) {
         let article = document.createElement("article");
         article.classList.add("card");
 
+        let nome = document.createElement("h2");
+        nome.textContent = dado.nome;
+        article.appendChild(nome);
+
+        let atividade = document.createElement("p");
+        atividade.textContent = `Atividade: de ${dado.comeco_fim[0]} a ${dado.comeco_fim[1]}`;
+        article.appendChild(atividade);
+
         cardContainer.appendChild(article);
     }
 }
