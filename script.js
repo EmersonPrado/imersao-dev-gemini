@@ -31,7 +31,11 @@ function renderizaCard(dados) {
         article.appendChild(nome);
 
         let atividade = document.createElement("p");
-        atividade.textContent = `Atividade: de ${dado.comeco_fim[0]} a ${dado.comeco_fim[1]}`;
+        if (dado.comeco_fim[1] === null) {
+            atividade.textContent = `Atividade: desde ${dado.comeco_fim[0]}`;
+        } else {
+            atividade.textContent = `Atividade: de ${dado.comeco_fim[0]} a ${dado.comeco_fim[1]}`;
+        }
         article.appendChild(atividade);
 
         mostraParagrafo("História", article, dado.historia);
