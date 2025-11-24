@@ -36,8 +36,8 @@ function renderizaCard(dados) {
 
         mostraLista("História", article, dado.historia);
         mostraLista("Estilos", article, dado.estilos);
-        mostraLista("Influenciadores", article, dado.influenciadores);
-        mostraLista("Influenciados", article, dado.influenciados);
+        mostraLista("Foi influenciado(a) por", article, dado.influenciadores);
+        mostraLista("Influenciou", article, dado.influenciados);
         mostraLista("Músicas", article, dado.musicas, true);
         mostraLista("Referências", article, dado.refs, true);
 
