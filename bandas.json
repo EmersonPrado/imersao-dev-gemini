@@ -1,0 +1,187 @@
+[
+    {
+        "nome": "Sister Rosetta Tharpe",
+        "comeco_fim": [1921, 1973],
+        "historia": ["Inventou o Rock"],
+        "estilos": ["Gospel"],
+        "influenciadores": ["Arizona Dranes", "Bessie Smith", "Louis Armstrong"],
+        "influenciados": [
+            "Tina Turner", "Little Richard", "Chuck Berry", "Johnny Cash", "Carl Perkins", "Elvis Presley", "Jerry Lee Lewis"
+        ],
+        "musicas": {
+            "Rock Me": "https://music.youtube.com/watch?v=7ZZE01z-VA8&si=3VbKn8m6fjZl9EOH",
+            "This Train": "https://music.youtube.com/watch?v=qHV3np40veQ&si=-VQs_XvYP6JwSxeC",
+            "Strange Things Happening Every Day": "https://music.youtube.com/watch?v=5ZVq04akR3Q&si=FenyIhBS4uml7OJ4"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://en.wikipedia.org/wiki/Sister_Rosetta_Tharpe",
+            "Rock & Roll Hall of Fame": "https://rockhall.com/inductees/sister-rosetta-tharpe/"
+        }
+    },
+    {
+        "nome": "Little Richard",
+        "comeco_fim": [1947, 2020],
+        "historia": ["Conhecido como o 'Arquiteto do Rock and Roll', sua música e presença de palco energética quebraram barreiras."],
+        "estilos": ["Rock and Roll", "R&B", "Soul", "Gospel"],
+        "influenciadores": ["Sister Rosetta Tharpe", "Esquerita", "Marion Williams"],
+        "influenciados": [
+            "James Brown", "The Beatles", "The Rolling Stones", "David Bowie", "Jimi Hendrix", "Prince"
+        ],
+        "musicas": {
+            "Tutti Frutti": "https://music.youtube.com/watch?v=LVI4--v6wAk",
+            "Long Tall Sally": "https://music.youtube.com/watch?v=sQ37a_1XoMA",
+            "Good Golly, Miss Molly": "https://music.youtube.com/watch?v=ZgdufzAuYjI"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Little_Richard",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/little-richard"
+        }
+    },
+    {
+        "nome": "Bill Haley & His Comets",
+        "comeco_fim": [1952, 1981],
+        "historia": ["Um dos primeiros grupos de rock and roll a alcançar sucesso mundial, popularizando o gênero com 'Rock Around the Clock'."],
+        "estilos": ["Rock and Roll", "Rockabilly", "Western Swing"],
+        "influenciadores": ["Louis Jordan", "The Treniers", "Big Joe Turner"],
+        "influenciados": [
+            "The Beatles", "Elvis Presley", "Jerry Lee Lewis", "Carl Perkins"
+        ],
+        "musicas": {
+            "Rock Around the Clock": "https://music.youtube.com/watch?v=v_44nAMigms",
+            "See You Later, Alligator": "https://music.youtube.com/watch?v=W0b-vpyk3s4",
+            "Shake, Rattle and Roll": "https://music.youtube.com/watch?v=8B7-Od4-j_s"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Bill_Haley_%26_His_Comets",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/bill-haley"
+        }
+    },
+    {
+        "nome": "Elvis Presley",
+        "comeco_fim": [1953, 1977],
+        "historia": ["Apelidado de 'Rei do Rock and Roll', foi uma das figuras culturais mais significativas do século XX."],
+        "estilos": ["Rock and Roll", "Pop", "Rockabilly", "Country", "Gospel"],
+        "influenciadores": ["Sister Rosetta Tharpe", "Arthur Crudup", "B.B. King", "Bill Monroe"],
+        "influenciados": [
+            "The Beatles", "Bob Dylan", "Bruce Springsteen", "Led Zeppelin", "Queen"
+        ],
+        "musicas": {
+            "Jailhouse Rock": "https://music.youtube.com/watch?v=PpsUOOfb-vE",
+            "Hound Dog": "https://music.youtube.com/watch?v=lzQ8GDBA8Is",
+            "Suspicious Minds": "https://music.youtube.com/watch?v=Wb0Jmy-JYbA"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Elvis_Presley",
+            "Graceland": "https://www.graceland.com/"
+        }
+    },
+    {
+        "nome": "Chuck Berry",
+        "comeco_fim": [1955, 2017],
+        "historia": ["Um dos pioneiros do Rock and Roll, conhecido por sua guitarra inovadora e presença de palco."],
+        "estilos": ["Rock and Roll", "Rhythm and Blues"],
+        "influenciadores": ["Sister Rosetta Tharpe", "T-Bone Walker", "Muddy Waters"],
+        "influenciados": [
+            "The Beatles", "The Rolling Stones", "The Beach Boys", "Jimi Hendrix", "Eric Clapton", "AC/DC"
+        ],
+        "musicas": {
+            "Johnny B. Goode": "https://music.youtube.com/watch?v=6ofD9t_sULs",
+            "Maybellene": "https://music.youtube.com/watch?v=i7pS-3632j4",
+            "Roll Over Beethoven": "https://music.youtube.com/watch?v=zD80CostTV0"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Chuck_Berry",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/chuck-berry"
+        }
+    },
+    {
+        "nome": "The Beatles",
+        "comeco_fim": [1960, 1970],
+        "historia": ["A banda mais influente da história do rock, revolucionando a música popular e a cultura global."],
+        "estilos": ["Rock", "Pop", "Rock Psicodélico"],
+        "influenciadores": ["Chuck Berry", "Little Richard", "Elvis Presley", "Buddy Holly"],
+        "influenciados": [
+            "Queen", "Oasis", "Radiohead", "The Killers", "Coldplay"
+        ],
+        "musicas": {
+            "Hey Jude": "https://music.youtube.com/watch?v=A_MjCqQoEog",
+            "Let It Be": "https://music.youtube.com/watch?v=QDYfE9mBjoI",
+            "Yesterday": "https://music.youtube.com/watch?v=QLeqb3bKolo"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Beatles",
+            "The Beatles Official Website": "https://www.thebeatles.com/"
+        }
+    },
+    {
+        "nome": "Bob Dylan",
+        "comeco_fim": [1961, null],
+        "historia": ["Uma das figuras mais importantes da música popular, conhecido por suas letras poéticas e socialmente conscientes que redefiniram o papel do compositor."],
+        "estilos": ["Folk", "Rock", "Blues", "Country"],
+        "influenciadores": ["Woody Guthrie", "Robert Johnson", "Hank Williams", "Little Richard"],
+        "influenciados": [
+            "The Beatles", "Jimi Hendrix", "Bruce Springsteen", "Patti Smith", "David Bowie"
+        ],
+        "musicas": {
+            "Like a Rolling Stone": "https://music.youtube.com/watch?v=L3s9-v5133I",
+            "Blowin' in the Wind": "https://music.youtube.com/watch?v=MMFj8uDubs4",
+            "The Times They Are a-Changin'": "https://music.youtube.com/watch?v=90WD_ats6eE"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Bob_Dylan",
+            "Bob Dylan Official Website": "https://www.bobdylan.com/"
+        }
+    },
+    {
+        "nome": "The Rolling Stones",
+        "comeco_fim": [1962, null],
+        "historia": ["Uma das bandas de rock mais duradouras e influentes, conhecida por seu estilo blues-rock e performances energéticas."],
+        "estilos": ["Rock", "Blues Rock", "R&B"],
+        "influenciadores": ["Chuck Berry", "Muddy Waters", "Howlin' Wolf", "Robert Johnson"],
+        "influenciados": [
+            "Guns N' Roses", "Aerosmith", "The Black Crowes", "Oasis", "The White Stripes"
+        ],
+        "musicas": {
+            "Satisfaction": "https://music.youtube.com/watch?v=nrIPxlFzDi0",
+            "Paint It Black": "https://music.youtube.com/watch?v=O4_ghOGJU1o",
+            "Start Me Up": "https://music.youtube.com/watch?v=SGyKff0zVtw"
+        },
+        "refs": {"Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Rolling_Stones", "The Rolling Stones Official Website": "https://www.rollingstones.com/"}
+    },
+    {
+        "nome": "The Who",
+        "comeco_fim": [1964, null],
+        "historia": ["Parte da Invasão Britânica, conhecidos por suas óperas rock, performances explosivas e por serem pioneiros do power chord."],
+        "estilos": ["Rock", "Hard Rock", "Mod"],
+        "influenciadores": ["Chuck Berry", "Bo Diddley", "Eddie Cochran", "James Brown"],
+        "influenciados": [
+            "Led Zeppelin", "Queen", "The Clash", "Pearl Jam", "Green Day"
+        ],
+        "musicas": {
+            "My Generation": "https://music.youtube.com/watch?v=s-JY_iGDBCc",
+            "Baba O'Riley": "https://music.youtube.com/watch?v=gY5rztWa1TM",
+            "Pinball Wizard": "https://music.youtube.com/watch?v=4AKbUm8GrbM"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Who",
+            "The Who Official Website": "https://www.thewho.com/"
+        }
+    },
+    {
+        "nome": "The Doors",
+        "comeco_fim": [1965, 1973],
+        "historia": ["Banda de rock psicodélico de Los Angeles, famosa pela poesia e presença de palco carismática de seu vocalista, Jim Morrison."],
+        "estilos": ["Rock Psicodélico", "Blues Rock", "Acid Rock"],
+        "influenciadores": ["Elvis Presley", "Frank Sinatra", "Muddy Waters", "William Blake"],
+        "influenciados": ["Iggy Pop", "The Stooges", "Joy Division", "Stone Temple Pilots", "Patti Smith"],
+        "musicas": {
+            "Light My Fire": "https://music.youtube.com/watch?v=M_yWyBjDEaU",
+            "Riders on the Storm": "https://music.youtube.com/watch?v=iv8GW1GaoIc",
+            "Break On Through (To the Other Side)": "https://music.youtube.com/watch?v=N365g_sC3nI"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Doors",
+            "The Doors Official Website": "https://www.thedoors.com/"
+        }
+    }
+]
