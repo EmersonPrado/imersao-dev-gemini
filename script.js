@@ -38,21 +38,34 @@ function renderizaCard(dados) {
         mostraLista("Estilos", article, dado.estilos);
         mostraLista("Influenciadores", article, dado.influenciadores);
         mostraLista("Influenciados", article, dado.influenciados);
+        mostraLista("Músicas", article, dado.musicas, true);
+        mostraLista("Referências", article, dado.refs, true);
 
         cardContainer.appendChild(article);
     }
 }
 
-function mostraLista(nome, elemento, lista) {
+function mostraLista(nome, elemento, lista, link=false) {
     let cabecalho = document.createElement("h3");
     cabecalho.textContent = nome;
     elemento.appendChild(cabecalho);
 
     let conteudo = document.createElement("ul");
-    for (let item of lista) {
-        let li = document.createElement("li");
-        li.textContent = item;
-        conteudo.appendChild(li);
+    if (!link) {
+        for (let item of lista) {
+            let li = document.createElement("li");
+            li.textContent = item;
+            conteudo.appendChild(li);
+        }
+    } else {
+        for (let item in lista) {
+            let li = document.createElement("li");
+            let link = document.createElement("a");
+            link.href = lista[item];
+            link.textContent = item;
+            li.appendChild(link);
+            conteudo.appendChild(li);
+        }
     }
 
     elemento.appendChild(conteudo);
