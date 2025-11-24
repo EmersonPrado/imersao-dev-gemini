@@ -187,4 +187,1016 @@
             "Página Oficial": "https://www.thedoors.com/"
         }
     }
+,
+    {
+        "nome": "Led Zeppelin",
+        "comeco_fim": [1968, 1980],
+        "historia": "Banda britânica de rock, considerada uma das mais bem-sucedidas, inovadoras e influentes da história. Seu som pesado e centrado na guitarra é regularmente citado como um dos progenitores do hard rock e do heavy metal.",
+        "estilos": ["Hard Rock", "Heavy Metal", "Blues Rock", "Folk Rock"],
+        "influenciadores": ["The Who", "Robert Johnson", "Muddy Waters", "Chuck Berry", "Elvis Presley"],
+        "influenciados": ["Queen", "Guns N' Roses", "Pearl Jam", "The White Stripes", "Rush"],
+        "musicas": {
+            "Stairway to Heaven": "https://music.youtube.com/watch?v=QkF3oxziUI4",
+            "Whole Lotta Love": "https://music.youtube.com/watch?v=Mln0RciE2o0",
+            "Black Dog": "https://music.youtube.com/watch?v=yBuub4j1_8c"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Led_Zeppelin",
+            "Página Oficial": "https://www.ledzeppelin.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/led-zeppelin"
+        }
+    },
+    {
+        "nome": "Queen",
+        "comeco_fim": [1970, null],
+        "historia": "Banda britânica de rock que se destacou pela sua diversidade musical, arranjos em múltiplas camadas, harmonias vocais e pela performance carismática do vocalista Freddie Mercury. É uma das bandas mais bem-sucedidas comercialmente no mundo.",
+        "estilos": ["Rock", "Hard Rock", "Glam Rock", "Arena Rock"],
+        "influenciadores": ["The Beatles", "Led Zeppelin", "Jimi Hendrix", "Elvis Presley", "The Who"],
+        "influenciados": ["Guns N' Roses", "Metallica", "George Michael", "Lady Gaga", "Katy Perry"],
+        "musicas": {
+            "Bohemian Rhapsody": "https://music.youtube.com/watch?v=fJ9rUzIMcZQ",
+            "We Will Rock You": "https://music.youtube.com/watch?v=7-31Z6CgH4A",
+            "Don't Stop Me Now": "https://music.youtube.com/watch?v=HgzGwKwLmgM"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Queen",
+            "Página Oficial": "http://www.queenonline.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/queen"
+        }
+    },
+    {
+        "nome": "Jimi Hendrix",
+        "comeco_fim": [1963, 1970],
+        "historia": "Amplamente considerado um dos guitarristas mais influentes da história e um dos músicos mais célebres do século XX. Foi pioneiro nas possibilidades explosivas da guitarra elétrica, e seu estilo inovador de tocar influenciou inúmeros músicos.",
+        "estilos": ["Rock Psicodélico", "Hard Rock", "Blues Rock", "Acid Rock"],
+        "influenciadores": ["Muddy Waters", "B.B. King", "Chuck Berry", "Little Richard", "Bob Dylan"],
+        "influenciados": ["Prince", "Stevie Ray Vaughan", "John Frusciante", "Lenny Kravitz", "Eric Clapton"],
+        "musicas": {
+            "Purple Haze": "https://music.youtube.com/watch?v=WGoDaYjdfSg",
+            "All Along the Watchtower": "https://music.youtube.com/watch?v=TLV4_2Zp2G4",
+            "Voodoo Child (Slight Return)": "https://music.youtube.com/watch?v=IZBlqcbpmxY"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Jimi_Hendrix",
+            "Página Oficial": "https://www.jimihendrix.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/jimi-hendrix-experience"
+        }
+    },
+    {
+        "nome": "David Bowie",
+        "comeco_fim": [1962, 2016],
+        "historia": "Uma figura proeminente na música popular por mais de cinco décadas, aclamado pelos críticos e músicos por seu trabalho inovador. Sua carreira foi marcada pela reinvenção, inovação visual e uma profundidade intelectual em sua música.",
+        "estilos": ["Art Rock", "Glam Rock", "Pop", "Eletrônica"],
+        "influenciadores": ["Little Richard", "Elvis Presley", "Bob Dylan", "The Velvet Underground"],
+        "influenciados": ["Lady Gaga", "U2", "The Killers", "Arcade Fire", "Joy Division"],
+        "musicas": {
+            "Space Oddity": "https://music.youtube.com/watch?v=iYYRH4apXDo",
+            "Heroes": "https://music.youtube.com/watch?v=lXgkuM2NhYI",
+            "Let's Dance": "https://music.youtube.com/watch?v=N4d7Wp9kKjA"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/David_Bowie",
+            "Página Oficial": "https://www.davidbowie.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/david-bowie"
+        }
+    },
+    {
+        "nome": "AC/DC",
+        "comeco_fim": [1973, null],
+        "historia": "Banda de rock australiana formada pelos irmãos Malcolm e Angus Young. Seu som de hard rock baseado em riffs simples e poderosos os tornou uma das bandas de rock mais influentes e bem-sucedidas da história.",
+        "estilos": ["Hard Rock", "Blues Rock", "Rock and Roll"],
+        "influenciadores": ["Chuck Berry", "Led Zeppelin", "The Rolling Stones", "Little Richard"],
+        "influenciados": ["Guns N' Roses", "Metallica", "Nirvana", "Green Day", "Foo Fighters"],
+        "musicas": {
+            "Back in Black": "https://music.youtube.com/watch?v=pAgnJDJN4VA",
+            "Highway to Hell": "https://music.youtube.com/watch?v=l482T0yNkeo",
+            "Thunderstruck": "https://music.youtube.com/watch?v=v2AC41dglnM"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/AC/DC",
+            "Página Oficial": "https://www.acdc.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/acdc"
+        }
+    },
+    {
+        "nome": "Guns N' Roses",
+        "comeco_fim": [1985, null],
+        "historia": "Banda americana de hard rock que ajudou a redefinir o som do rock no final dos anos 80 e início dos 90. Seu álbum de estreia, 'Appetite for Destruction', é um dos álbuns mais vendidos de todos os tempos.",
+        "estilos": ["Hard Rock", "Heavy Metal", "Blues Rock"],
+        "influenciadores": ["The Rolling Stones", "Led Zeppelin", "Aerosmith", "AC/DC", "Queen"],
+        "influenciados": ["Nirvana", "Pearl Jam", "The Strokes", "Avenged Sevenfold", "Foo Fighters"],
+        "musicas": {
+            "Sweet Child o' Mine": "https://music.youtube.com/watch?v=1w7OgIMMRc4",
+            "Welcome to the Jungle": "https://music.youtube.com/watch?v=o1tj2zJ2Wvg",
+            "November Rain": "https://music.youtube.com/watch?v=8SbUC-UaAxE"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Guns_N%27_Roses",
+            "Página Oficial": "https://www.gunsnroses.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/guns-n-roses"
+        }
+    },
+    {
+        "nome": "Pearl Jam",
+        "comeco_fim": [1990, null],
+        "historia": "Banda de rock americana e uma das principais do movimento grunge de Seattle nos anos 90. Conhecida por suas performances ao vivo intensas e por sua postura crítica em relação à indústria da música.",
+        "estilos": ["Grunge", "Rock Alternativo", "Hard Rock"],
+        "influenciadores": ["The Who", "Neil Young", "Led Zeppelin", "The Clash", "Ramones"],
+        "influenciados": ["The Strokes", "The Killers", "Silverchair", "Puddle of Mudd"],
+        "musicas": {
+            "Alive": "https://music.youtube.com/watch?v=qM0zINtulhM",
+            "Jeremy": "https://music.youtube.com/watch?v=MS91knuzoOA",
+            "Even Flow": "https://music.youtube.com/watch?v=CxKWTzr-k6s"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Pearl_Jam",
+            "Página Oficial": "https://pearljam.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/pearl-jam"
+        }
+    },
+    {
+        "nome": "Green Day",
+        "comeco_fim": [1987, null],
+        "historia": "Banda americana de punk rock que ajudou a popularizar o gênero nos anos 90 e 2000. O álbum 'Dookie' (1994) foi um sucesso mundial, e a ópera rock 'American Idiot' (2004) revitalizou sua popularidade.",
+        "estilos": ["Punk Rock", "Pop-Punk", "Rock Alternativo"],
+        "influenciadores": ["The Clash", "Ramones", "The Who", "Sex Pistols"],
+        "influenciados": ["Blink-182", "Sum 41", "Fall Out Boy", "My Chemical Romance"],
+        "musicas": {
+            "American Idiot": "https://music.youtube.com/watch?v=Ee_uujKuJMI",
+            "Basket Case": "https://music.youtube.com/watch?v=NUTGr5t3MoY",
+            "Boulevard of Broken Dreams": "https://music.youtube.com/watch?v=Soa3gO7tL-c"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Green_Day",
+            "Página Oficial": "https://greenday.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/green-day"
+        }
+    }
+,
+    {
+        "nome": "Black Sabbath",
+        "comeco_fim": [1968, 2017],
+        "historia": "Considerados os pioneiros do heavy metal, a banda britânica Black Sabbath definiu o gênero com seus riffs de guitarra sombrios e pesados, letras sobre ocultismo, guerra e crítica social. Sua influência é sentida em quase todas as bandas de metal que se seguiram.",
+        "estilos": ["Heavy Metal", "Hard Rock", "Doom Metal"],
+        "influenciadores": ["Led Zeppelin", "The Who", "Cream", "Jimi Hendrix"],
+        "influenciados": ["Metallica", "Slayer", "Iron Maiden", "Judas Priest", "Soundgarden", "Nirvana"],
+        "musicas": {
+            "Paranoid": "https://music.youtube.com/watch?v=0qanF-91aJo",
+            "Iron Man": "https://music.youtube.com/watch?v=5s7_WbiR79E",
+            "War Pigs": "https://music.youtube.com/watch?v=L3gr66oB0MA"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Black_Sabbath",
+            "Página Oficial": "https://www.blacksabbath.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/black-sabbath"
+        }
+    },
+    {
+        "nome": "Motörhead",
+        "comeco_fim": [1975, 2015],
+        "historia": "Liderada pelo icônico Lemmy Kilmister, Motörhead foi uma força implacável no rock. A banda fundiu a velocidade do punk rock com a intensidade do heavy metal, criando uma sonoridade que foi crucial para o desenvolvimento do speed metal e do thrash metal.",
+        "estilos": ["Heavy Metal", "Speed Metal", "Rock and Roll"],
+        "influenciadores": ["Little Richard", "Elvis Presley", "MC5", "The Beatles"],
+        "influenciados": ["Metallica", "Slayer", "Megadeth", "Venom", "Anthrax"],
+        "musicas": {
+            "Ace of Spades": "https://music.youtube.com/watch?v=3mbvWn1EY6g",
+            "Overkill": "https://music.youtube.com/watch?v=3VLC4O9q_pA",
+            "Killed by Death": "https://music.youtube.com/watch?v=N_56e6_a93I"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Mot%C3%B6rhead",
+            "Página Oficial": "https://imotorhead.com/"
+        }
+    },
+    {
+        "nome": "Sex Pistols",
+        "comeco_fim": [1975, 1978],
+        "historia": "A banda que personificou o movimento punk no Reino Unido. Com uma carreira curta mas explosiva, os Sex Pistols desafiaram a monarquia e a sociedade britânica com sua música crua, atitude niilista e letras provocativas, inspirando uma geração de músicos a adotar a ética 'faça você mesmo'.",
+        "estilos": ["Punk Rock"],
+        "influenciadores": ["The Stooges", "New York Dolls", "Ramones", "The Who"],
+        "influenciados": ["The Clash", "Joy Division", "Green Day", "Nirvana", "The Smiths"],
+        "musicas": {
+            "Anarchy in the U.K.": "https://music.youtube.com/watch?v=q31WY0E_2-w",
+            "God Save the Queen": "https://music.youtube.com/watch?v=yqrAPOZxgzU",
+            "Pretty Vacant": "https://music.youtube.com/watch?v=V5s0q_I6MXM"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Sex_Pistols",
+            "Página Oficial": "https://www.sexpistolsofficial.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/sex-pistols"
+        }
+    },
+    {
+        "nome": "Dead Kennedys",
+        "comeco_fim": [1978, 1986],
+        "historia": "Uma das bandas mais importantes e controversas da cena punk hardcore americana. Conhecidos por suas letras satíricas e politicamente carregadas, que criticavam a política, o consumismo e a autoridade, com um som rápido e energético.",
+        "estilos": ["Hardcore Punk", "Punk Rock"],
+        "influenciadores": ["Sex Pistols", "The Clash", "Ramones", "The Stooges"],
+        "influenciados": ["Bad Religion", "NOFX", "The Offspring", "System of a Down"],
+        "musicas": {
+            "Holiday in Cambodia": "https://music.youtube.com/watch?v=M62iTS2U_2I",
+            "California Über Alles": "https://music.youtube.com/watch?v=GoA_zY6tqQw",
+            "Nazi Punks Fuck Off": "https://music.youtube.com/watch?v=a4I4qEX3t-A"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Dead_Kennedys",
+            "Página Oficial": "https://www.deadkennedys.com/"
+        }
+    },
+    {
+        "nome": "The Cure",
+        "comeco_fim": [1978, null],
+        "historia": "Banda britânica que foi fundamental no desenvolvimento do rock gótico e do rock alternativo. Liderada por Robert Smith, a música do The Cure transita entre paisagens sonoras sombrias e melancólicas e canções pop cativantes, marcadas por letras introspectivas e poéticas.",
+        "estilos": ["Rock Gótico", "Post-Punk", "Rock Alternativo", "New Wave"],
+        "influenciadores": ["David Bowie", "The Beatles", "Jimi Hendrix", "Siouxsie and the Banshees"],
+        "influenciados": ["The Smashing Pumpkins", "Jane's Addiction", "My Chemical Romance", "Blink-182"],
+        "musicas": {
+            "Just Like Heaven": "https://music.youtube.com/watch?v=8Dhn_iIQXDE",
+            "Boys Don't Cry": "https://music.youtube.com/watch?v=9GkVhgIeGJQ",
+            "Lovesong": "https://music.youtube.com/watch?v=ks_qOI0lzho"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Cure",
+            "Página Oficial": "https://www.thecure.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/cure"
+        }
+    },
+    {
+        "nome": "Sisters of Mercy",
+        "comeco_fim": [1980, null],
+        "historia": "Uma das bandas mais influentes da cena do rock gótico dos anos 80. Com a voz profunda de Andrew Eldritch e o uso proeminente de uma bateria eletrônica (apelidada de 'Doktor Avalanche'), criaram uma atmosfera sombria e dançante que definiu o gênero.",
+        "estilos": ["Rock Gótico", "Post-Punk"],
+        "influenciadores": ["David Bowie", "Leonard Cohen", "The Stooges", "Motörhead"],
+        "influenciados": ["Bauhaus", "Type O Negative", "Paradise Lost", "HIM"],
+        "musicas": {
+            "This Corrosion": "https://music.youtube.com/watch?v=q-gK-u2s7vY",
+            "Lucretia My Reflection": "https://music.youtube.com/watch?v=I-s8i2J2V2s",
+            "Temple of Love": "https://music.youtube.com/watch?v=JHveqGNSK0A"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Sisters_of_Mercy",
+            "Página Oficial": "https://www.the-sisters-of-mercy.com/"
+        }
+    },
+    {
+        "nome": "Metallica",
+        "comeco_fim": [1981, null],
+        "historia": "Uma das bandas de heavy metal mais bem-sucedidas comercialmente e aclamadas pela crítica. O Metallica expandiu os limites do thrash metal, com velocidade, musicalidade complexa e agressividade, tornando-se uma das 'Quatro Grandes' do gênero.",
+        "estilos": ["Thrash Metal", "Heavy Metal", "Hard Rock"],
+        "influenciadores": ["Black Sabbath", "Motörhead", "Diamond Head", "AC/DC"],
+        "influenciados": ["Korn", "Avenged Sevenfold", "Trivium", "Gojira"],
+        "musicas": {
+            "Master of Puppets": "https://music.youtube.com/watch?v=E0ozmU9cJDg",
+            "Enter Sandman": "https://music.youtube.com/watch?v=CD-E-LDc384",
+            "One": "https://music.youtube.com/watch?v=EzgGTTtR0kc"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Metallica",
+            "Página Oficial": "https://www.metallica.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/metallica"
+        }
+    },
+    {
+        "nome": "Slayer",
+        "comeco_fim": [1981, 2019],
+        "historia": "Parte dos 'Quatro Grandes' do thrash metal, Slayer é conhecido por seu som distintamente agressivo, com guitarras rápidas, letras controversas e temas sombrios. 'Reign in Blood' (1986) é frequentemente citado como um dos álbuns de metal mais pesados e influentes de todos os tempos.",
+        "estilos": ["Thrash Metal"],
+        "influenciadores": ["Black Sabbath", "Judas Priest", "Motörhead", "Venom"],
+        "influenciados": ["Cannibal Corpse", "Sepultura", "Pantera", "Slipknot"],
+        "musicas": {
+            "Raining Blood": "https://music.youtube.com/watch?v=z8ZqFlw6hYg",
+            "Angel of Death": "https://music.youtube.com/watch?v=G0lG6_s4otc",
+            "South of Heaven": "https://music.youtube.com/watch?v=Jb22_avH6o4"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Slayer",
+            "Página Oficial": "https://www.slayer.net/"
+        }
+    },
+    {
+        "nome": "Iron Maiden",
+        "comeco_fim": [1975, null],
+        "historia": "Uma das bandas mais importantes e influentes da New Wave of British Heavy Metal. O Iron Maiden é famoso por suas melodias de guitarra harmonizadas, o vocal operístico de Bruce Dickinson, e seu mascote icônico, 'Eddie'.",
+        "estilos": ["Heavy Metal"],
+        "influenciadores": ["Black Sabbath", "Deep Purple", "Led Zeppelin", "The Who"],
+        "influenciados": ["Metallica", "Slayer", "Dream Theater", "Avenged Sevenfold"],
+        "musicas": {
+            "The Trooper": "https://music.youtube.com/watch?v=2G5rfPISIwo",
+            "Hallowed Be Thy Name": "https://music.youtube.com/watch?v=J51LPlP-s9o",
+            "Run to the Hills": "https://music.youtube.com/watch?v=3ZlDZPYzfm4"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Iron_Maiden",
+            "Página Oficial": "https://www.ironmaiden.com/"
+        }
+    },
+    {
+        "nome": "Judas Priest",
+        "comeco_fim": [1969, null],
+        "historia": "Frequentemente creditada por definir o visual do heavy metal com couro e tachas, Judas Priest foi pioneira ao introduzir o som de guitarras gêmeas e o vocal agudo e operístico de Rob Halford, influenciando inúmeras bandas de metal.",
+        "estilos": ["Heavy Metal", "Hard Rock"],
+        "influenciadores": ["Black Sabbath", "Led Zeppelin", "Deep Purple", "Queen"],
+        "influenciados": ["Metallica", "Slayer", "Pantera", "Megadeth"],
+        "musicas": {
+            "Breaking the Law": "https://music.youtube.com/watch?v=L397TWLwrUU",
+            "Painkiller": "https://music.youtube.com/watch?v=nM__lPTWThU",
+            "Living After Midnight": "https://music.youtube.com/watch?v=G6gI2MBkY2E"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Judas_Priest",
+            "Página Oficial": "https://www.judaspriest.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/judas-priest"
+        }
+    },
+    {
+        "nome": "Soundgarden",
+        "comeco_fim": [1984, 2017],
+        "historia": "Uma das bandas seminais da cena grunge de Seattle. O Soundgarden combinava elementos do punk rock e do heavy metal com uma sensibilidade psicodélica, destacando-se pela poderosa extensão vocal de Chris Cornell e afinações de guitarra não convencionais.",
+        "estilos": ["Grunge", "Rock Alternativo", "Heavy Metal", "Hard Rock"],
+        "influenciadores": ["Black Sabbath", "Led Zeppelin", "The Stooges", "The Velvet Underground"],
+        "influenciados": ["Alice in Chains", "Stone Temple Pilots", "Queens of the Stone Age", "System of a Down"],
+        "musicas": {
+            "Black Hole Sun": "https://music.youtube.com/watch?v=3mbBbFH9fAg",
+            "Spoonman": "https://music.youtube.com/watch?v=T0_zzCLLRvE",
+            "Fell on Black Days": "https://music.youtube.com/watch?v=ySzrJ4GRF7s"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Soundgarden",
+            "Página Oficial": "https://www.soundgardenworld.com/"
+        }
+    },
+    {
+        "nome": "Joy Division",
+        "comeco_fim": [1976, 1980],
+        "historia": "Apesar de sua curta existência, o Joy Division se tornou uma das bandas mais influentes do movimento pós-punk. Seu som sombrio e atmosférico, combinado com as letras existenciais e a presença de palco intensa de Ian Curtis, abriu caminho para o rock gótico e alternativo.",
+        "estilos": ["Post-Punk", "Rock Gótico"],
+        "influenciadores": ["David Bowie", "The Doors", "The Velvet Underground", "Sex Pistols"],
+        "influenciados": ["The Cure", "U2", "The Smiths", "Interpol", "The Killers"],
+        "musicas": {
+            "Love Will Tear Us Apart": "https://music.youtube.com/watch?v=zuuObGsB0No",
+            "Disorder": "https://music.youtube.com/watch?v=Qrzp425heGg",
+            "Atmosphere": "https://music.youtube.com/watch?v=1EdUjlawLJM"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Joy_Division",
+            "Página Oficial": "http://joydivisionofficial.com/"
+        }
+    },
+    {
+        "nome": "The Smiths",
+        "comeco_fim": [1982, 1987],
+        "historia": "Uma das bandas de rock alternativo mais importantes dos anos 80. The Smiths combinou a guitarra melódica e cheia de arpejos de Johnny Marr com as letras espirituosas, deprimidas e literárias de Morrissey, definindo o som do indie rock britânico.",
+        "estilos": ["Rock Alternativo", "Indie Rock", "Jangle Pop"],
+        "influenciadores": ["The Beatles", "The Kinks", "David Bowie", "New York Dolls"],
+        "influenciados": ["Oasis", "Blur", "Radiohead", "The Killers", "Belle and Sebastian"],
+        "musicas": {
+            "There Is a Light That Never Goes Out": "https://music.youtube.com/watch?v=n-cD4oLk_D0",
+            "This Charming Man": "https://music.youtube.com/watch?v=cJrp33-wI1I",
+            "How Soon Is Now?": "https://music.youtube.com/watch?v=h_T7o_yv3qA"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Smiths",
+            "Página Oficial": "https://www.officialsmiths.co.uk/"
+        }
+    },
+    {
+        "nome": "Bauhaus",
+        "comeco_fim": [1978, 1983],
+        "historia": "Considerados um dos fundadores do rock gótico, o Bauhaus é conhecido por seu som minimalista e sombrio, que emergiu da cena pós-punk. A faixa 'Bela Lugosi's Dead', com mais de nove minutos, é amplamente vista como o marco zero do gênero gótico.",
+        "estilos": ["Rock Gótico", "Post-Punk"],
+        "influenciadores": ["David Bowie", "The Velvet Underground", "The Stooges", "Syd Barrett"],
+        "influenciados": ["Type O Negative", "Jane's Addiction", "Marilyn Manson", "Nine Inch Nails"],
+        "musicas": {
+            "Bela Lugosi's Dead": "https://music.youtube.com/watch?v=OKRJfIPiJGY",
+            "She's in Parties": "https://music.youtube.com/watch?v=pnT0432zI-w",
+            "Ziggy Stardust": "https://music.youtube.com/watch?v=z2nQ-3g_pT4"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Bauhaus_(banda)",
+            "Página Oficial": "https://www.bauhausmusik.com/"
+        }
+    }
+,
+    {
+        "nome": "Mutantes",
+        "comeco_fim": [1966, 1978],
+        "historia": "Peça central do movimento Tropicália, os Mutantes são uma das bandas mais inovadoras e experimentalistas do Brasil. Eles fundiram rock psicodélico, pop, e elementos da música brasileira, sendo aclamados internacionalmente por sua criatividade e influência, inclusive por artistas como Kurt Cobain e David Byrne.",
+        "estilos": ["Rock Psicodélico", "Tropicália", "Rock Experimental", "Rock Progressivo"],
+        "influenciadores": ["The Beatles", "Jimi Hendrix", "Sly & the Family Stone", "Gilberto Gil"],
+        "influenciados": ["Nirvana", "Beck", "Pato Fu", "Ira!"],
+        "musicas": {
+            "Panis et Circenses": "https://music.youtube.com/watch?v=fmuLjinJ22s",
+            "Balada do Louco": "https://music.youtube.com/watch?v=G8j9tG2a3g0",
+            "A Minha Menina": "https://music.youtube.com/watch?v=uZxU-YlppXk"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Os_Mutantes"
+        }
+    },
+    {
+        "nome": "Secos e Molhados",
+        "comeco_fim": [1971, 1974],
+        "historia": "Fenômeno musical do início dos anos 70, o Secos e Molhados chocou o Brasil da ditadura com sua sonoridade única que misturava rock, MPB e fado, e uma estética andrógina e performática, liderada pela figura icônica de Ney Matogrosso. Tiveram uma carreira curta, mas deixaram um legado duradouro.",
+        "estilos": ["Glam Rock", "Rock Progressivo", "MPB"],
+        "influenciadores": ["David Bowie", "T. Rex", "Caetano Veloso", "Elis Regina"],
+        "influenciados": ["Barão Vermelho", "Capital Inicial", "Pitty", "RPM"],
+        "musicas": {
+            "Sangue Latino": "https://music.youtube.com/watch?v=7naEa8t3aV8",
+            "O Vira": "https://music.youtube.com/watch?v=j3-F-5F-LzE",
+            "Rosa de Hiroshima": "https://music.youtube.com/watch?v=Bf9y2ueHuWw"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Secos_%26_Molhados"
+        }
+    },
+    {
+        "nome": "Legião Urbana",
+        "comeco_fim": [1982, 1996],
+        "historia": "Uma das bandas mais populares e influentes do rock brasileiro. Liderada pelo letrista e vocalista Renato Russo, a Legião Urbana capturou o espírito de uma geração com suas letras poéticas que abordavam temas como amor, política e questões existenciais, tornando-se um fenômeno de massa.",
+        "estilos": ["Rock Alternativo", "Post-Punk", "Folk Rock"],
+        "influenciadores": ["The Smiths", "Joy Division", "The Cure", "Bob Dylan"],
+        "influenciados": ["Pitty", "Jota Quest", "Skank", "Los Hermanos"],
+        "musicas": {
+            "Faroeste Caboclo": "https://music.youtube.com/watch?v=6kare_kFAnw",
+            "Pais e Filhos": "https://music.youtube.com/watch?v=p132T6-hP1A",
+            "Eduardo e Mônica": "https://music.youtube.com/watch?v=fW2rUaLBA4A"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Legi%C3%A3o_Urbana"
+        }
+    },
+    {
+        "nome": "Paralamas do Sucesso",
+        "comeco_fim": [1982, null],
+        "historia": "Uma das bandas mais longevas e bem-sucedidas do rock brasileiro, Os Paralamas do Sucesso misturaram rock, reggae e ska com ritmos brasileiros. Com a liderança de Herbert Vianna, a banda é conhecida tanto por suas canções dançantes quanto por suas letras com forte crítica social.",
+        "estilos": ["Rock", "Ska", "Reggae Rock"],
+        "influenciadores": ["The Police", "The Clash", "Bob Marley", "Gilberto Gil"],
+        "influenciados": ["Skank", "Jota Quest", "Cidade Negra", "O Rappa"],
+        "musicas": {
+            "Lanterna dos Afogados": "https://music.youtube.com/watch?v=x4bgp_i0b3g",
+            "Meu Erro": "https://music.youtube.com/watch?v=j9a-q2j2I5Y",
+            "Aonde Quer Que Eu Vá": "https://music.youtube.com/watch?v=YV_8E3n-5Wc"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Os_Paralamas_do_Sucesso",
+            "Página Oficial": "https://www.osparalamas.com.br/"
+        }
+    },
+    {
+        "nome": "Barão Vermelho",
+        "comeco_fim": [1981, null],
+        "historia": "Banda que revelou Cazuza, um dos maiores poetas do rock brasileiro. O Barão Vermelho trouxe de volta o rock and roll básico e visceral, com influências do blues. Mesmo após a saída de Cazuza, a banda continuou sua carreira com Roberto Frejat nos vocais, consolidando-se como um pilar do rock nacional.",
+        "estilos": ["Rock", "Blues Rock", "Hard Rock"],
+        "influenciadores": ["The Rolling Stones", "Led Zeppelin", "Secos e Molhados", "Raul Seixas"],
+        "influenciados": ["Skank", "Pato Fu", "Los Hermanos"],
+        "musicas": {
+            "Pro Dia Nascer Feliz": "https://music.youtube.com/watch?v=yJyr-ds2R-s",
+            "Bete Balanço": "https://music.youtube.com/watch?v=s-qJGI-aI2s",
+            "Por Você": "https://music.youtube.com/watch?v=3T9Cz3nO_2s"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Bar%C3%A3o_Vermelho_(banda)",
+            "Página Oficial": "https://www.baraovermelho.com.br/"
+        }
+    },
+    {
+        "nome": "Garotos Podres",
+        "comeco_fim": [1982, null],
+        "historia": "Uma das bandas pioneiras e mais importantes do movimento punk no Brasil. Com letras de forte cunho político e social, criticando o sistema, o fascismo e as desigualdades, os Garotos Podres se tornaram uma voz para a juventude operária e marginalizada de São Paulo.",
+        "estilos": ["Punk Rock", "Oi!"],
+        "influenciadores": ["Sex Pistols", "The Clash", "Sham 69"],
+        "influenciados": ["Ratos de Porão", "Cólera", "Devotos"],
+        "musicas": {
+            "Papai Noel Velho Batuta": "https://music.youtube.com/watch?v=Xf4CqL1a_mE",
+            "Vou Fazer Cocô": "https://music.youtube.com/watch?v=7_QG03n9hGk",
+            "Anarquia Oi!": "https://music.youtube.com/watch?v=5Vj_Gg-gGgI"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Garotos_Podres"
+        }
+    },
+    {
+        "nome": "Ratos de Porão",
+        "comeco_fim": [1981, null],
+        "historia": "Formada na efervescência do punk paulistano, Ratos de Porão (ou R.D.P.) evoluiu do som punk tradicional para o crossover thrash, tornando-se uma das bandas brasileiras de música extrema mais conhecidas no exterior. Liderada por João Gordo, suas letras abordam violência, corrupção e problemas sociais.",
+        "estilos": ["Crossover Thrash", "Hardcore Punk", "Thrash Metal"],
+        "influenciadores": ["Discharge", "Dead Kennedys", "Slayer", "Motörhead"],
+        "influenciados": ["Sepultura", "Krisiun", "Mukeka di Rato"],
+        "musicas": {
+            "Crucificados pelo Sistema": "https://music.youtube.com/watch?v=w2jTh9u3V2Y",
+            "Amazônia Nunca Mais": "https://music.youtube.com/watch?v=u_vD3gy6qN4",
+            "Beber Até Morrer": "https://music.youtube.com/watch?v=jZ-eGjYJg-E"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Ratos_de_Por%C3%A3o",
+            "Página Oficial": "https://www.ratosdeporao.org/"
+        }
+    },
+    {
+        "nome": "Violeta de Outono",
+        "comeco_fim": [1985, null],
+        "historia": "Banda pioneira do rock psicodélico e pós-punk no Brasil. Fortemente influenciada pelo rock dos anos 60 e 70, como Pink Floyd e The Beatles, a banda criou uma sonoridade etérea e atmosférica, destacando-se na cena underground paulistana dos anos 80.",
+        "estilos": ["Rock Psicodélico", "Post-Punk", "Dream Pop"],
+        "influenciadores": ["Pink Floyd", "The Beatles", "The Doors", "Joy Division"],
+        "influenciados": ["Boogarins", "BIKE"],
+        "musicas": {
+            "Outono": "https://music.youtube.com/watch?v=yWd-yYgB-gM",
+            "Dia Eterno": "https://music.youtube.com/watch?v=s-sYd-g-s-s",
+            "Luz": "https://music.youtube.com/watch?v=s-sYd-g-s-s"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Violeta_de_Outono"
+        }
+    },
+    {
+        "nome": "Nação Zumbi",
+        "comeco_fim": [1991, null],
+        "historia": "Criadora do movimento Manguebeat, a Nação Zumbi, originalmente liderada pelo carismático Chico Science, revolucionou a música brasileira ao misturar rock, maracatu, funk e música eletrônica. Após a morte de Science, a banda continuou sob a liderança de Jorge Du Peixe, mantendo sua relevância e inovação.",
+        "estilos": ["Manguebeat", "Rock Alternativo", "Funk Rock"],
+        "influenciadores": ["James Brown", "Gilberto Gil", "The Clash", "Public Enemy"],
+        "influenciados": ["O Rappa", "Mundo Livre S/A", "Cordel do Fogo Encantado"],
+        "musicas": {
+            "Maracatu Atômico": "https://music.youtube.com/watch?v=i-t-I_ffbA4",
+            "A Praieira": "https://music.youtube.com/watch?v=YSe2lA33y4E",
+            "Da Lama ao Caos": "https://music.youtube.com/watch?v=__2ABJj2n8I"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Na%C3%A7%C3%A3o_Zumbi",
+            "Página Oficial": "https://www.nacaozumbi.com.br/"
+        }
+    },
+    {
+        "nome": "Pitty",
+        "comeco_fim": [2003, null],
+        "historia": "Uma das maiores representantes femininas do rock brasileiro no século XXI. Pitty emergiu na cena musical com um som que mescla hard rock e rock alternativo, e letras que falam sobre feminismo, críticas sociais e empoderamento, conquistando uma legião de fãs.",
+        "estilos": ["Rock Alternativo", "Hard Rock", "Punk Rock"],
+        "influenciadores": ["Legião Urbana", "Raul Seixas", "Nirvana", "The Smiths"],
+        "influenciados": ["Supercombo", "Far From Alaska"],
+        "musicas": {
+            "Máscara": "https://music.youtube.com/watch?v=6bMLrA_0O2g",
+            "Admirável Chip Novo": "https://music.youtube.com/watch?v=jmw_8-d-4R4",
+            "Na Sua Estante": "https://music.youtube.com/watch?v=g61L04-1j04"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Pitty",
+            "Página Oficial": "https://www.pitty.com.br/"
+        }
+    },
+    {
+        "nome": "Capital Inicial",
+        "comeco_fim": [1982, null],
+        "historia": "Formada em Brasília após o fim da banda Aborto Elétrico, o Capital Inicial se tornou um dos grandes nomes do rock nacional. Liderada por Dinho Ouro Preto, a banda possui um som que vai do pós-punk a um rock mais pop, com hits que marcaram gerações.",
+        "estilos": ["Rock", "Rock Alternativo", "Post-Punk"],
+        "influenciadores": ["The Clash", "The Cure", "Legião Urbana", "Ramones"],
+        "influenciados": ["Detonautas Roque Clube", "CPM 22"],
+        "musicas": {
+            "Primeiros Erros": "https://music.youtube.com/watch?v=G1j3i-o83A8",
+            "Natasha": "https://music.youtube.com/watch?v=kxyb_w0RSsA",
+            "A Sua Maneira": "https://music.youtube.com/watch?v=wYw2s2TvoaM"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Capital_Inicial",
+            "Página Oficial": "https://www.capitalinicial.com.br/"
+        }
+    },
+    {
+        "nome": "Ira!",
+        "comeco_fim": [1981, null],
+        "historia": "Banda paulistana com forte influência do punk e do mod rock. Liderada pela dupla Nasi (vocal) e Edgard Scandurra (guitarra), o Ira! construiu uma carreira sólida com canções que mesclam a urgência do rock com melodias bem construídas e letras que retratam a vida urbana em São Paulo.",
+        "estilos": ["Rock Alternativo", "Post-Punk"],
+        "influenciadores": ["The Who", "The Jam", "The Clash", "Mutantes"],
+        "influenciados": ["Skank", "Pato Fu"],
+        "musicas": {
+            "Envelheço na Cidade": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "Flores em Você": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "O Girassol": "https://music.youtube.com/watch?v=L-d_q-t_t-c"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Ira!",
+            "Página Oficial": "https://www.iraoficial.com/"
+        }
+    },
+    {
+        "nome": "Titãs",
+        "comeco_fim": [1982, null],
+        "historia": "Uma das bandas mais criativas e versáteis do rock brasileiro. Os Titãs começaram como um coletivo de oito músicos, explorando sonoridades que iam do new wave e punk a baladas e MPB. Suas letras são conhecidas pela ironia e crítica social afiada.",
+        "estilos": ["Rock", "Rock Alternativo", "New Wave", "Punk Rock"],
+        "influenciadores": ["The Clash", "Secos e Molhados", "Raul Seixas", "The Police"],
+        "influenciados": ["Raimundos", "Charlie Brown Jr.", "Skank"],
+        "musicas": {
+            "Epitáfio": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "Polícia": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "Homem Primata": "https://music.youtube.com/watch?v=L-d_q-t_t-c"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Tit%C3%A3s_(banda)",
+            "Página Oficial": "https://www.titas.net/"
+        }
+    },
+    {
+        "nome": "Cólera",
+        "comeco_fim": [1979, null],
+        "historia": "Uma das primeiras e mais influentes bandas punk do Brasil. Com uma filosofia pacifista e anarquista, o Cólera foi pioneiro em turnês internacionais independentes e na postura 'faça você mesmo', tornando-se uma referência para a cena punk global.",
+        "estilos": ["Punk Rock", "Hardcore Punk"],
+        "influenciadores": ["The Clash", "Ramones", "Stiff Little Fingers"],
+        "influenciados": ["Inocentes", "Olho Seco"],
+        "musicas": {
+            "Pela Paz": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "Verde": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "Medo": "https://music.youtube.com/watch?v=L-d_q-t_t-c"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/C%C3%B3lera_(banda)"
+        }
+    },
+    {
+        "nome": "Olho Seco",
+        "comeco_fim": [1980, null],
+        "historia": "Banda icônica da primeira geração do punk paulistano, conhecida por seu som cru, rápido e agressivo. O Olho Seco, com o vocalista Fábio Sampaio, foi uma das bandas centrais do festival 'O Começo do Fim do Mundo' e ajudou a definir a estética do hardcore no Brasil.",
+        "estilos": ["Hardcore Punk", "Punk Rock"],
+        "influenciadores": ["Discharge", "Chaos UK", "Cólera"],
+        "influenciados": ["Ratos de Porão", "Lobotomia"],
+        "musicas": {
+            "Botas, Fuzis, Capacetes": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "Isto é Olho Seco": "https://music.youtube.com/watch?v=L-d_q-t_t-c",
+            "Nada": "https://music.youtube.com/watch?v=L-d_q-t_t-c"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Olho_Seco_(banda)"
+        }
+    }
+,
+    {
+        "nome": "Black Flag",
+        "comeco_fim": [1976, 1986],
+        "historia": "Uma das bandas mais importantes e influentes da cena hardcore punk americana. Liderada pelo guitarrista e principal compositor Greg Ginn, a Black Flag foi pioneira na ética 'faça você mesmo' (DIY), criando seu próprio selo (SST Records) e uma extensa rede de turnês. Seu som evoluiu do punk cru para incorporar elementos de heavy metal, jazz e free-form, deixando um legado duradouro no rock alternativo.",
+        "estilos": ["Hardcore Punk", "Post-Hardcore"],
+        "influenciadores": ["The Stooges", "Ramones", "Black Sabbath", "The Damned"],
+        "influenciados": ["Nirvana", "Soundgarden", "Fugazi", "Melvins", "Misfits"],
+        "musicas": {
+            "Rise Above": "https://music.youtube.com/watch?v=v=xGv-N2dF-dI",
+            "TV Party": "https://music.youtube.com/watch?v=v=lEJp6sE_i5E",
+            "My War": "https://music.youtube.com/watch?v=v=A31i_4-s3-Y"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Black_Flag",
+            "Página Oficial": "https://www.blackflagband.com/"
+        }
+    },
+    {
+        "nome": "Melvins",
+        "comeco_fim": [1983, null],
+        "historia": "Banda do estado de Washington que teve um impacto profundo no desenvolvimento do grunge e do sludge metal. Com um som lento, pesado e experimental, influenciado por Black Sabbath e Black Flag, os Melvins, liderados por Buzz Osborne, foram uma inspiração direta para bandas como Nirvana e Soundgarden.",
+        "estilos": ["Sludge Metal", "Grunge", "Rock Experimental", "Doom Metal"],
+        "influenciadores": ["Black Sabbath", "Black Flag", "The Who", "Kiss"],
+        "influenciados": ["Nirvana", "Soundgarden", "Tool", "Mastodon", "Sunn O)))"],
+        "musicas": {
+            "Honey Bucket": "https://music.youtube.com/watch?v=v=5l_mke22-bE",
+            "Revolve": "https://music.youtube.com/watch?v=v=--LwA-a_T4g",
+            "The Bit": "https://music.youtube.com/watch?v=v=__U-2Zl4cYE"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Melvins",
+            "Página Oficial": "https://www.themelvins.net/"
+        }
+    },
+    {
+        "nome": "Celtic Frost",
+        "comeco_fim": [1984, 1993],
+        "historia": "Formada na Suíça a partir das cinzas do Hellhammer, Celtic Frost foi uma banda pioneira e extremamente influente na cena do metal extremo dos anos 80. Liderada por Tom G. Warrior, a banda inovou ao misturar elementos de thrash, black e doom metal com passagens sinfônicas e avant-garde, ajudando a criar o que viria a ser o metal gótico e o black metal sinfônico.",
+        "estilos": ["Thrash Metal", "Black Metal", "Doom Metal", "Avant-garde Metal"],
+        "influenciadores": ["Black Sabbath", "Venom", "Motörhead", "Discharge"],
+        "influenciados": ["Sepultura", "Paradise Lost", "My Dying Bride", "Emperor", "Darkthrone"],
+        "musicas": {
+            "Circle of the Tyrants": "https://music.youtube.com/watch?v=v=eJ8d247I8wc",
+            "Procreation (of the Wicked)": "https://music.youtube.com/watch?v=v=s-iO-t_4-wA",
+            "Into the Pandemonium": "https://music.youtube.com/watch?v=v=s-iO-t_4-wA"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Celtic_Frost"
+        }
+    },
+    {
+        "nome": "Sepultura",
+        "comeco_fim": [1984, null],
+        "historia": "A banda de heavy metal brasileira de maior sucesso internacional. Formada em Belo Horizonte pelos irmãos Max e Igor Cavalera, o Sepultura evoluiu de um som cru de death/thrash metal para incorporar elementos de música tribal e industrial, especialmente nos álbuns 'Chaos A.D.' e 'Roots', este último sendo um marco na história do metal.",
+        "estilos": ["Thrash Metal", "Death Metal", "Groove Metal", "Nu Metal"],
+        "influenciadores": ["Motörhead", "Slayer", "Celtic Frost", "Black Sabbath"],
+        "influenciados": ["Korn", "Slipknot", "Gojira", "System of a Down", "Soulfly"],
+        "musicas": {
+            "Roots Bloody Roots": "https://music.youtube.com/watch?v=v=F_6Ijv5O-g0",
+            "Refuse/Resist": "https://music.youtube.com/watch?v=v=6-22l9_24-I",
+            "Territory": "https://music.youtube.com/watch?v=v=m3y_2d3qaV0"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Sepultura",
+            "Página Oficial": "https://www.sepultura.com.br/"
+        }
+    },
+    {
+        "nome": "Alice in Chains",
+        "comeco_fim": [1987, null],
+        "historia": "Uma das 'quatro grandes' bandas da cena grunge de Seattle. O Alice in Chains se destacou com um som mais sombrio e pesado, com influências do heavy metal, e pelas harmonias vocais distintas entre o vocalista Layne Staley e o guitarrista Jerry Cantrell. Suas letras frequentemente exploravam temas como depressão, vício e morte.",
+        "estilos": ["Grunge", "Rock Alternativo", "Heavy Metal", "Sludge Metal"],
+        "influenciadores": ["Black Sabbath", "Led Zeppelin", "Soundgarden", "The Stooges"],
+        "influenciados": ["Godsmack", "Staind", "Creed", "Nickelback", "Avenged Sevenfold"],
+        "musicas": {
+            "Man in the Box": "https://music.youtube.com/watch?v=v=TAqZb52sgpU",
+            "Would?": "https://music.youtube.com/watch?v=v=Nco_kh8xJDs",
+            "Rooster": "https://music.youtube.com/watch?v=v=uAE6Il6OTcs"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Alice_in_Chains",
+            "Página Oficial": "https://aliceinchains.com/",
+            "Rock & Roll Hall of Fame": "https://www.rockhall.com/inductees/alice-chains"
+        }
+    },
+    {
+        "nome": "Brujeria",
+        "comeco_fim": [1989, null],
+        "historia": "Supergrupo de deathgrind mexicano-americano formado por membros de bandas como Fear Factory, Napalm Death e Faith No More. A banda cultiva uma imagem misteriosa, usando pseudônimos e máscaras, com letras em espanhol que abordam satanismo, narcotráfico e política de forma satírica e extrema. O nome significa 'bruxaria' em espanhol.",
+        "estilos": ["Deathgrind", "Grindcore", "Death Metal"],
+        "influenciadores": ["Napalm Death", "Terrorizer", "Slayer", "Dead Kennedys"],
+        "influenciados": ["Asesino", "Cattle Decapitation"],
+        "musicas": {
+            "Matando Güeros": "https://music.youtube.com/watch?v=v=Ukhomw3-0hA",
+            "Brujerizmo": "https://music.youtube.com/watch?v=v=1yZl5A-lEaM",
+            "La Migra": "https://music.youtube.com/watch?v=v=1yZl5A-lEaM"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Brujeria_(banda)"
+        }
+    },
+    {
+        "nome": "Misfits",
+        "comeco_fim": [1977, null],
+        "historia": "Pioneiros do horror punk, os Misfits combinaram a agressividade do punk rock com melodias inspiradas no pop dos anos 50 e letras baseadas em filmes de terror e ficção científica. Liderada por Glenn Danzig em sua fase clássica, a banda criou uma estética icônica que influenciou profundamente tanto o punk quanto o metal.",
+        "estilos": ["Horror Punk", "Punk Rock", "Hardcore Punk"],
+        "influenciadores": ["Ramones", "The Damned", "The Cramps", "Elvis Presley"],
+        "influenciados": ["Metallica", "Guns N' Roses", "Green Day", "My Chemical Romance"],
+        "musicas": {
+            "Last Caress": "https://music.youtube.com/watch?v=v=9y25snz83ms",
+            "Die, Die My Darling": "https://music.youtube.com/watch?v=v=JoolQUDWq-o",
+            "Astro Zombies": "https://music.youtube.com/watch?v=v=TA6P6Sjeo1s"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Misfits",
+            "Página Oficial": "https://www.misfits.com/"
+        }
+    },
+    {
+        "nome": "Fugazi",
+        "comeco_fim": [1987, 2003],
+        "historia": "Banda de post-hardcore de Washington, D.C., conhecida por sua feroz ética 'faça você mesmo' (DIY), ativismo político e recusa em seguir as convenções da indústria musical (shows a preços baixos, sem merchandising). Liderada por Ian MacKaye (ex-Minor Threat), a música do Fugazi é complexa, rítmica e altamente influente.",
+        "estilos": ["Post-Hardcore", "Rock Alternativo", "Indie Rock"],
+        "influenciadores": ["The Ruts", "The Clash", "Black Flag", "James Brown"],
+        "influenciados": ["At the Drive-In", "Quicksand", "Refused", "Pearl Jam"],
+        "musicas": {
+            "Waiting Room": "https://music.youtube.com/watch?v=v=cMOAXm94VWo",
+            "I'm So Tired": "https://music.youtube.com/watch?v=v=4_4-Iq932A0",
+            "Suggestion": "https://music.youtube.com/watch?v=v=sg-ORoW_I4s"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Fugazi",
+            "Página Oficial": "https://www.dischord.com/band/fugazi"
+        }
+    },
+    {
+        "nome": "Tool",
+        "comeco_fim": [1990, null],
+        "historia": "Banda de Los Angeles conhecida por sua música complexa, que incorpora elementos de metal progressivo, rock psicodélico e art rock. As canções do Tool são frequentemente longas, com estruturas rítmicas incomuns e letras que exploram temas filosóficos e espirituais. A banda também é aclamada por sua arte visual e videoclipes em stop-motion.",
+        "estilos": ["Metal Progressivo", "Rock Alternativo", "Art Rock"],
+        "influenciadores": ["King Crimson", "Melvins", "Pink Floyd", "Rush"],
+        "influenciados": ["Deftones", "Gojira", "Mastodon", "Chevelle"],
+        "musicas": {
+            "Schism": "https://music.youtube.com/watch?v=v=MM62wjLrgmA",
+            "Sober": "https://music.youtube.com/watch?v=v=hglVqACd1C8",
+            "Lateralus": "https://music.youtube.com/watch?v=v=Y7JG63IuaWs"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Tool",
+            "Página Oficial": "https://toolband.com/"
+        }
+    },
+    {
+        "nome": "Mastodon",
+        "comeco_fim": [2000, null],
+        "historia": "Banda de heavy metal de Atlanta, Geórgia, aclamada pela crítica por sua habilidade técnica e composições ambiciosas. Seu som evoluiu de um sludge metal pesado e complexo para incorporar elementos de rock progressivo, stoner rock e rock psicodélico, frequentemente em álbuns conceituais.",
+        "estilos": ["Metal Progressivo", "Sludge Metal", "Stoner Metal"],
+        "influenciadores": ["Melvins", "Neurosis", "Iron Maiden", "Slayer"],
+        "influenciados": ["Baroness", "Kvelertak", "Gojira"],
+        "musicas": {
+            "Blood and Thunder": "https://music.youtube.com/watch?v=v=v-Su1xQjrcs",
+            "Oblivion": "https://music.youtube.com/watch?v=v=s6WGNd8QR-U",
+            "The Motherload": "https://music.youtube.com/watch?v=v=jW3L-J48G-g"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Mastodon_(banda)",
+            "Página Oficial": "https://www.mastodonrocks.com/"
+        }
+    },
+    {
+        "nome": "Korn",
+        "comeco_fim": [1993, null],
+        "historia": "Considerada a banda pioneira do nu metal, o Korn emergiu de Bakersfield, Califórnia, com um som único que misturava heavy metal, funk e hip-hop, caracterizado por guitarras de sete cordas com afinação baixa e os vocais viscerais de Jonathan Davis. A banda alcançou enorme sucesso comercial e definiu o som do metal no final dos anos 90.",
+        "estilos": ["Nu Metal", "Metal Alternativo"],
+        "influenciadores": ["Faith No More", "Sepultura", "Rage Against the Machine", "Red Hot Chili Peppers"],
+        "influenciados": ["Slipknot", "Limp Bizkit", "Disturbed", "Evanescence"],
+        "musicas": {
+            "Freak on a Leash": "https://music.youtube.com/watch?v=v=ro-9_1j2aJg",
+            "Blind": "https://music.youtube.com/watch?v=v=sgj6r4b8-y8",
+            "Coming Undone": "https://music.youtube.com/watch?v=v=CS2A9p-4t4I"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Korn",
+            "Página Oficial": "https://kornofficial.com/"
+        }
+    },
+    {
+        "nome": "Slipknot",
+        "comeco_fim": [1995, null],
+        "historia": "Banda de nu metal de Iowa conhecida por sua imagem agressiva, com nove membros usando máscaras e macacões, e por seu som caótico e intenso. O Slipknot combina elementos de heavy metal, nu metal e metal alternativo, com uma seção de percussão massiva, tornando-se uma das bandas de metal mais populares do mundo.",
+        "estilos": ["Nu Metal", "Metal Alternativo", "Heavy Metal"],
+        "influenciadores": ["Korn", "Sepultura", "Slayer", "Metallica"],
+        "influenciados": ["Bring Me the Horizon", "Trivium", "Gojira"],
+        "musicas": {
+            "Duality": "https://music.youtube.com/watch?v=v=6fVE8kSM43I",
+            "Before I Forget": "https://music.youtube.com/watch?v=v=qw2LU1yS7aw",
+            "Psychosocial": "https://music.youtube.com/watch?v=v=5abamRO41fE"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Slipknot",
+            "Página Oficial": "https://slipknot1.com/"
+        }
+    },
+    {
+        "nome": "Gojira",
+        "comeco_fim": [1996, null],
+        "historia": "Banda francesa de metal progressivo e técnico, aclamada por sua musicalidade complexa e letras com temas ambientais e espirituais. O Gojira desenvolveu um som único, combinando a brutalidade do death metal com a complexidade do metal progressivo e grooves pesados, tornando-se uma das bandas mais respeitadas do metal moderno.",
+        "estilos": ["Technical Death Metal", "Metal Progressivo", "Groove Metal"],
+        "influenciadores": ["Sepultura", "Morbid Angel", "Tool", "Metallica"],
+        "influenciados": ["Trivium", "Architects"],
+        "musicas": {
+            "Stranded": "https://music.youtube.com/watch?v=v=FNdC_3LR2AI",
+            "Silvera": "https://music.youtube.com/watch?v=v=iVvXB-Vwnco",
+            "The Art of Dying": "https://music.youtube.com/watch?v=v=2p06nFarAAs"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https.pt.wikipedia.org/wiki/Gojira",
+            "Página Oficial": "https://www.gojira-music.com/"
+        }
+    },
+    {
+        "nome": "Soulfly",
+        "comeco_fim": [1997, null],
+        "historia": "Formada por Max Cavalera após sua saída do Sepultura, Soulfly continua a exploração de Max com a fusão de metal e world music. A banda combina groove metal e nu metal com influências de música tribal brasileira e de outras culturas, mantendo a agressividade e as letras espirituais e políticas características de seu fundador.",
+        "estilos": ["Groove Metal", "Nu Metal", "Thrash Metal"],
+        "influenciadores": ["Sepultura", "Slayer", "Bob Marley", "Black Flag"],
+        "influenciados": ["Cavalera Conspiracy"],
+        "musicas": {
+            "Eye for an Eye": "https://music.youtube.com/watch?v=v=d2n5vWA2I0g",
+            "Prophecy": "https://music.youtube.com/watch?v=v=0sl-i4l-39c",
+            "Back to the Primitive": "https://music.youtube.com/watch?v=v=c8y0-1a5bSg"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Soulfly",
+            "Página Oficial": "https://www.soulfly.com/"
+        }
+    }
+    ,
+    {
+        "nome": "Lo-Fi",
+        "comeco_fim": [2009, null],
+        "historia": "Banda de punk rock de São José dos Campos (SP), formada em 2009 com a proposta de fazer um som simples e direto. Sua música é caracterizada pela estética Lo-Fi (baixa fidelidade), com influências do punk rock e do rock alternativo dos anos 90, resultando em uma sonoridade crua e energética.",
+        "estilos": ["Punk Rock", "Lo-Fi", "Rock Alternativo", "Garage Rock"],
+        "influenciadores": ["Ramones", "Buzzcocks", "The Stooges", "Nirvana"],
+        "influenciados": [],
+        "musicas": {
+            "Não Vou Acreditar": "https://www.youtube.com/watch?v=2Gv-y2m-p9E",
+            "Fim de Semana": "https://www.youtube.com/watch?v=m_vFwDBW0do",
+            "Tanto Faz": "https://www.youtube.com/watch?v=3-3A6b5yT-A"
+        },
+        "refs": {
+            "Bandcamp": "https://lofipunkrock.bandcamp.com/",
+            "Spotify": "https://open.spotify.com/intl-pt/artist/7JBloAKLIDP68YKDSM5IBb",
+            "Facebook": "https://www.facebook.com/bandalofi/"
+        }
+    }
+,
+    {
+        "nome": "Rita Lee",
+        "comeco_fim": [1966, 2012],
+        "historia": "Considerada a 'Rainha do Rock Brasileiro', Rita Lee foi uma figura central na música e cultura do Brasil. Começou sua carreira com Os Mutantes, banda fundamental da Tropicália, e depois seguiu para uma carreira solo de imenso sucesso, marcada pela ironia, letras inteligentes e uma mistura de rock com pop, disco e bossa nova.",
+        "estilos": ["Rock", "Pop Rock", "Rock Psicodélico", "Hard Rock"],
+        "influenciadores": ["The Beatles", "The Rolling Stones", "Janis Joplin", "Tropicália"],
+        "influenciados": ["Pitty", "Pato Fu", "Marisa Monte", "Cássia Eller"],
+        "musicas": {
+            "Ovelha Negra": "https://music.youtube.com/watch?v=j9p0OzwGNEg",
+            "Mania de Você": "https://music.youtube.com/watch?v=c51138UeA-c",
+            "Lança Perfume": "https://music.youtube.com/watch?v=BqH63o_s_UI"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Rita_Lee"
+        }
+    },
+    {
+        "nome": "Siouxsie And The Banshees",
+        "comeco_fim": [1976, 2002],
+        "historia": "Banda britânica pioneira do pós-punk, liderada pela icônica vocalista Siouxsie Sioux. O som da banda evoluiu do punk abrasivo para uma sonoridade mais atmosférica e sofisticada, sendo fundamental para a criação e desenvolvimento do rock gótico. Sua influência estética e musical é vasta, impactando o rock alternativo, o indie e a música gótica.",
+        "estilos": ["Post-Punk", "Rock Gótico", "New Wave", "Rock Alternativo"],
+        "influenciadores": ["David Bowie", "The Stooges", "The Velvet Underground", "Roxy Music"],
+        "influenciados": ["The Cure", "The Smiths", "Radiohead", "PJ Harvey", "Garbage"],
+        "musicas": {
+            "Spellbound": "https://music.youtube.com/watch?v=gP01-l33iC4",
+            "Hong Kong Garden": "https://music.youtube.com/watch?v=Y-l9GQJRl9o",
+            "Cities in Dust": "https://music.youtube.com/watch?v=wsOHvP1XnIA"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Siouxsie_and_the_Banshees",
+            "Página Oficial": "http://siouxsieandthebanshees.co.uk/"
+        }
+    },
+    {
+        "nome": "Cássia Eller",
+        "comeco_fim": [1990, 2001],
+        "historia": "Dona de uma das vozes mais marcantes da música brasileira, Cássia Eller foi uma intérprete visceral e eclética. Com uma presença de palco poderosa, ela transitava com naturalidade entre o rock, o blues, o pop e a MPB, dando novas e intensas interpretações a canções de diversos compositores, além de suas próprias músicas.",
+        "estilos": ["Rock", "MPB", "Blues Rock"],
+        "influenciadores": ["Janis Joplin", "The Beatles", "Rita Lee", "Luiz Melodia"],
+        "influenciados": ["Pitty", "Ana Carolina", "Maria Gadú"],
+        "musicas": {
+            "Malandragem": "https://music.youtube.com/watch?v=Vp529y5a-4o",
+            "O Segundo Sol": "https://music.youtube.com/watch?v=EwaZtB8_2W4",
+            "Por Enquanto": "https://music.youtube.com/watch?v=8y_3Bv2w3d0"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/C%C3%A1ssia_Eller"
+        }
+    },
+    {
+        "nome": "Nervosa",
+        "comeco_fim": [2010, null],
+        "historia": "Banda brasileira de thrash metal formada em São Paulo, que rapidamente ganhou destaque internacional. Composta exclusivamente por mulheres em suas formações iniciais, a Nervosa é conhecida por seu som rápido e agressivo, na linha do thrash metal dos anos 80, com letras que abordam críticas sociais e políticas.",
+        "estilos": ["Thrash Metal", "Death Metal"],
+        "influenciadores": ["Slayer", "Sepultura", "Kreator", "Exodus"],
+        "influenciados": ["Crypta"],
+        "musicas": {
+            "Masked Betrayer": "https://music.youtube.com/watch?v=35hS-2g-0-g",
+            "Into Moshpit": "https://music.youtube.com/watch?v=8y_3Bv2w3d0",
+            "Guided by Evil": "https://music.youtube.com/watch?v=R1s0pI3908A"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Nervosa_(banda)",
+            "Página Oficial": "https://www.nervosaofficial.com/"
+        }
+    },
+    {
+        "nome": "Crypta",
+        "comeco_fim": [2019, null],
+        "historia": "Banda de death metal formada por ex-integrantes da Nervosa e da Burning Witches. A Crypta rapidamente chamou a atenção da cena do metal mundial com seu som técnico e brutal, resgatando a sonoridade clássica do death metal do final dos anos 80 e início dos 90, com um toque moderno e agressivo.",
+        "estilos": ["Death Metal"],
+        "influenciadores": ["Death", "Morbid Angel", "Pestilence", "Sepultura", "Nervosa"],
+        "influenciados": [],
+        "musicas": {
+            "From the Ashes": "https://music.youtube.com/watch?v=lcmMhFHechA",
+            "Starvation": "https://music.youtube.com/watch?v=keuShS3-A-M",
+            "Dark Night of the Soul": "https://music.youtube.com/watch?v=8b9k_I_23y4"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Crypta",
+            "Página Oficial": "https://www.cryptaofficial.com/"
+        }
+    },
+    {
+        "nome": "Babies In Toyland",
+        "comeco_fim": [1987, 2001],
+        "historia": "Banda americana de punk rock formada exclusivamente por mulheres, parte da cena de Minneapolis. Liderada pela vocalista e guitarrista Kat Bjelland, a banda foi uma das pioneiras do movimento 'Riot Grrrl', embora não se associassem diretamente a ele. Seu som era cru, abrasivo e caótico, com uma performance de palco intensa e imprevisível.",
+        "estilos": ["Punk Rock", "Rock Alternativo", "Grunge"],
+        "influenciadores": ["The Stooges", "Sonic Youth", "The Birthday Party"],
+        "influenciados": ["Hole", "L7", "Bikini Kill"],
+        "musicas": {
+            "Bruise Violet": "https://music.youtube.com/watch?v=yCv-yQse-qA",
+            "He's My Thing": "https://music.youtube.com/watch?v=2Gv-y2m-p9E",
+            "Handsome & Gretel": "https://music.youtube.com/watch?v=3-3A6b5yT-A"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://en.wikipedia.org/wiki/Babes_in_Toyland_(band)"
+        }
+    },
+    {
+        "nome": "L7",
+        "comeco_fim": [1985, 2001],
+        "historia": "Banda de rock alternativo de Los Angeles, formada apenas por mulheres. A L7 combinou a energia do punk rock com riffs pesados do heavy metal e a atitude do grunge. Elas foram figuras centrais no movimento 'Riot Grrrl' e organizaram os concertos 'Rock for Choice' em apoio ao direito ao aborto, usando sua música como plataforma para o ativismo feminista.",
+        "estilos": ["Grunge", "Rock Alternativo", "Punk Rock", "Heavy Metal"],
+        "influenciadores": ["Ramones", "Motörhead", "The Stooges", "Black Sabbath"],
+        "influenciados": ["Hole", "Distillers", "The Donnas"],
+        "musicas": {
+            "Pretend We're Dead": "https://music.youtube.com/watch?v=2Gv-y2m-p9E",
+            "Shitlist": "https://music.youtube.com/watch?v=m_vFwDBW0do",
+            "Everglade": "https://music.youtube.com/watch?v=3-3A6b5yT-A"
+        },
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/L7_(banda)",
+            "Página Oficial": "https://l7theband.com/"
+        }
+    }
 ]
