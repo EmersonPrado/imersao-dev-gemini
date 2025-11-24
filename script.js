@@ -34,6 +34,26 @@ function renderizaCard(dados) {
         atividade.textContent = `Atividade: de ${dado.comeco_fim[0]} a ${dado.comeco_fim[1]}`;
         article.appendChild(atividade);
 
+        mostraLista("História", article, dado.historia);
+        mostraLista("Estilos", article, dado.estilos);
+        mostraLista("Influenciadores", article, dado.influenciadores);
+        mostraLista("Influenciados", article, dado.influenciados);
+
         cardContainer.appendChild(article);
     }
+}
+
+function mostraLista(nome, elemento, lista) {
+    let cabecalho = document.createElement("h3");
+    cabecalho.textContent = nome;
+    elemento.appendChild(cabecalho);
+
+    let conteudo = document.createElement("ul");
+    for (let item of lista) {
+        let li = document.createElement("li");
+        li.textContent = item;
+        conteudo.appendChild(li);
+    }
+
+    elemento.appendChild(conteudo);
 }
