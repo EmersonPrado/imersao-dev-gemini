@@ -110,7 +110,7 @@
         },
         "refs": {
             "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Beatles",
-            "The Beatles Official Website": "https://www.thebeatles.com/"
+            "Página Oficial": "https://www.thebeatles.com/"
         }
     },
     {
@@ -129,7 +129,7 @@
         },
         "refs": {
             "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/Bob_Dylan",
-            "Bob Dylan Official Website": "https://www.bobdylan.com/"
+            "Página Oficial": "https://www.bobdylan.com/"
         }
     },
     {
@@ -146,7 +146,10 @@
             "Paint It Black": "https://music.youtube.com/watch?v=O4_ghOGJU1o",
             "Start Me Up": "https://music.youtube.com/watch?v=SGyKff0zVtw"
         },
-        "refs": {"Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Rolling_Stones", "The Rolling Stones Official Website": "https://www.rollingstones.com/"}
+        "refs": {
+            "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Rolling_Stones",
+            "Página Oficial": "https://www.rollingstones.com/"
+        }
     },
     {
         "nome": "The Who",
@@ -164,7 +167,7 @@
         },
         "refs": {
             "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Who",
-            "The Who Official Website": "https://www.thewho.com/"
+            "Página Oficial": "https://www.thewho.com/"
         }
     },
     {
@@ -181,7 +184,7 @@
         },
         "refs": {
             "Artigo Wikipedia": "https://pt.wikipedia.org/wiki/The_Doors",
-            "The Doors Official Website": "https://www.thedoors.com/"
+            "Página Oficial": "https://www.thedoors.com/"
         }
     }
 ]
