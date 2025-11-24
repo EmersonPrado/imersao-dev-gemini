@@ -1,6 +1,8 @@
 let dados = [];
 
 async function iniciarBusca() {
+    const termoBusca = document.getElementById('input-busca').value.toLowerCase();
+
     if (dados.length === 0) {
         try {
             let resposta = await fetch("bandas.json");
@@ -10,4 +12,6 @@ async function iniciarBusca() {
             return;
         }
     }
+
+    const dadosFiltrados = dados.filter(dado => dado.nome.toLowerCase().includes(termoBusca));
 }
