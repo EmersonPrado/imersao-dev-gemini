@@ -34,7 +34,7 @@ function renderizaCard(dados) {
         atividade.textContent = `Atividade: de ${dado.comeco_fim[0]} a ${dado.comeco_fim[1]}`;
         article.appendChild(atividade);
 
-        mostraLista("História", article, dado.historia);
+        mostraParagrafo("História", article, dado.historia);
         mostraLista("Estilos", article, dado.estilos);
         mostraLista("Foi influenciado(a) por", article, dado.influenciadores);
         mostraLista("Influenciou", article, dado.influenciados);
@@ -43,6 +43,17 @@ function renderizaCard(dados) {
 
         cardContainer.appendChild(article);
     }
+}
+
+function mostraParagrafo(nome, elemento, texto) {
+    let cabecalho = document.createElement("h3");
+    cabecalho.textContent = nome;
+    elemento.appendChild(cabecalho);
+
+    let conteudo = document.createElement("p");
+    conteudo.textContent = texto;
+
+    elemento.appendChild(conteudo);
 }
 
 function mostraLista(nome, elemento, lista, link=false) {

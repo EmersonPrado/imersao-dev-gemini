@@ -2,7 +2,7 @@
     {
         "nome": "Sister Rosetta Tharpe",
         "comeco_fim": [1921, 1973],
-        "historia": ["Inventou o Rock"],
+        "historia": "Inventou o Rock",
         "estilos": ["Gospel"],
         "influenciadores": ["Arizona Dranes", "Bessie Smith", "Louis Armstrong"],
         "influenciados": [
@@ -21,7 +21,7 @@
     {
         "nome": "Little Richard",
         "comeco_fim": [1947, 2020],
-        "historia": ["Conhecido como o 'Arquiteto do Rock and Roll', sua música e presença de palco energética quebraram barreiras."],
+        "historia": "Conhecido como o 'Arquiteto do Rock and Roll', sua música e presença de palco energética quebraram barreiras.",
         "estilos": ["Rock and Roll", "R&B", "Soul", "Gospel"],
         "influenciadores": ["Sister Rosetta Tharpe", "Esquerita", "Marion Williams"],
         "influenciados": [
@@ -40,7 +40,7 @@
     {
         "nome": "Bill Haley & His Comets",
         "comeco_fim": [1952, 1981],
-        "historia": ["Um dos primeiros grupos de rock and roll a alcançar sucesso mundial, popularizando o gênero com 'Rock Around the Clock'."],
+        "historia": "Um dos primeiros grupos de rock and roll a alcançar sucesso mundial, popularizando o gênero com 'Rock Around the Clock'.",
         "estilos": ["Rock and Roll", "Rockabilly", "Western Swing"],
         "influenciadores": ["Louis Jordan", "The Treniers", "Big Joe Turner"],
         "influenciados": [
@@ -59,7 +59,7 @@
     {
         "nome": "Elvis Presley",
         "comeco_fim": [1953, 1977],
-        "historia": ["Apelidado de 'Rei do Rock and Roll', foi uma das figuras culturais mais significativas do século XX."],
+        "historia": "Apelidado de 'Rei do Rock and Roll', foi uma das figuras culturais mais significativas do século XX.",
         "estilos": ["Rock and Roll", "Pop", "Rockabilly", "Country", "Gospel"],
         "influenciadores": ["Sister Rosetta Tharpe", "Arthur Crudup", "B.B. King", "Bill Monroe"],
         "influenciados": [
@@ -78,7 +78,7 @@
     {
         "nome": "Chuck Berry",
         "comeco_fim": [1955, 2017],
-        "historia": ["Um dos pioneiros do Rock and Roll, conhecido por sua guitarra inovadora e presença de palco."],
+        "historia": "Um dos pioneiros do Rock and Roll, conhecido por sua guitarra inovadora e presença de palco.",
         "estilos": ["Rock and Roll", "Rhythm and Blues"],
         "influenciadores": ["Sister Rosetta Tharpe", "T-Bone Walker", "Muddy Waters"],
         "influenciados": [
@@ -97,7 +97,7 @@
     {
         "nome": "The Beatles",
         "comeco_fim": [1960, 1970],
-        "historia": ["A banda mais influente da história do rock, revolucionando a música popular e a cultura global."],
+        "historia": "A banda mais influente da história do rock, revolucionando a música popular e a cultura global.",
         "estilos": ["Rock", "Pop", "Rock Psicodélico"],
         "influenciadores": ["Chuck Berry", "Little Richard", "Elvis Presley", "Buddy Holly"],
         "influenciados": [
@@ -116,7 +116,7 @@
     {
         "nome": "Bob Dylan",
         "comeco_fim": [1961, null],
-        "historia": ["Uma das figuras mais importantes da música popular, conhecido por suas letras poéticas e socialmente conscientes que redefiniram o papel do compositor."],
+        "historia": "Uma das figuras mais importantes da música popular, conhecido por suas letras poéticas e socialmente conscientes que redefiniram o papel do compositor.",
         "estilos": ["Folk", "Rock", "Blues", "Country"],
         "influenciadores": ["Woody Guthrie", "Robert Johnson", "Hank Williams", "Little Richard"],
         "influenciados": [
@@ -135,7 +135,7 @@
     {
         "nome": "The Rolling Stones",
         "comeco_fim": [1962, null],
-        "historia": ["Uma das bandas de rock mais duradouras e influentes, conhecida por seu estilo blues-rock e performances energéticas."],
+        "historia": "Uma das bandas de rock mais duradouras e influentes, conhecida por seu estilo blues-rock e performances energéticas.",
         "estilos": ["Rock", "Blues Rock", "R&B"],
         "influenciadores": ["Chuck Berry", "Muddy Waters", "Howlin' Wolf", "Robert Johnson"],
         "influenciados": [
@@ -151,7 +151,7 @@
     {
         "nome": "The Who",
         "comeco_fim": [1964, null],
-        "historia": ["Parte da Invasão Britânica, conhecidos por suas óperas rock, performances explosivas e por serem pioneiros do power chord."],
+        "historia": "Parte da Invasão Britânica, conhecidos por suas óperas rock, performances explosivas e por serem pioneiros do power chord.",
         "estilos": ["Rock", "Hard Rock", "Mod"],
         "influenciadores": ["Chuck Berry", "Bo Diddley", "Eddie Cochran", "James Brown"],
         "influenciados": [
@@ -170,7 +170,7 @@
     {
         "nome": "The Doors",
         "comeco_fim": [1965, 1973],
-        "historia": ["Banda de rock psicodélico de Los Angeles, famosa pela poesia e presença de palco carismática de seu vocalista, Jim Morrison."],
+        "historia": "Banda de rock psicodélico de Los Angeles, famosa pela poesia e presença de palco carismática de seu vocalista, Jim Morrison.",
         "estilos": ["Rock Psicodélico", "Blues Rock", "Acid Rock"],
         "influenciadores": ["Elvis Presley", "Frank Sinatra", "Muddy Waters", "William Blake"],
         "influenciados": ["Iggy Pop", "The Stooges", "Joy Division", "Stone Temple Pilots", "Patti Smith"],
