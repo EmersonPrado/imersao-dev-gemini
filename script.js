@@ -1,3 +1,5 @@
+let cardContainer = document.querySelector(".card-container")
+
 let dados = [];
 
 async function iniciarBusca() {
@@ -14,4 +16,16 @@ async function iniciarBusca() {
     }
 
     const dadosFiltrados = dados.filter(dado => dado.nome.toLowerCase().includes(termoBusca));
+
+    cardContainer.innerHTML = '';
+    renderizaCard(dadosFiltrados);
+}
+
+function renderizaCard(dados) {
+    for (let dado of dados) {
+        let article = document.createElement("article");
+        article.classList.add("card");
+
+        cardContainer.appendChild(article);
+    }
 }
