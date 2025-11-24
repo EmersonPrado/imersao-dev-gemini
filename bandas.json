@@ -2,8 +2,8 @@
     {
         "nome": "Sister Rosetta Tharpe",
         "comeco_fim": [1921, 1973],
-        "historia": "Inventou o Rock",
-        "estilos": ["Gospel"],
+        "historia": "Conhecida como a 'Madrinha do Rock and Roll', foi uma cantora, compositora e guitarrista americana pioneira. Alcançou popularidade nas décadas de 1930 e 1940 com suas gravações de gospel, caracterizadas por uma mistura única de letras espirituais e guitarra elétrica, que foi fundamental para as origens do rock and roll. Foi uma das primeiras a usar distorção pesada na guitarra, influenciando grandes nomes como Chuck Berry, Elvis Presley e Little Richard.",
+        "estilos": ["Gospel", "Blues", "Rhythm and Blues", "Rock and Roll"],
         "influenciadores": ["Arizona Dranes", "Bessie Smith", "Louis Armstrong"],
         "influenciados": [
             "Tina Turner", "Little Richard", "Chuck Berry", "Johnny Cash", "Carl Perkins", "Elvis Presley", "Jerry Lee Lewis"
